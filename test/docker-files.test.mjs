@@ -78,7 +78,7 @@ describe('Docker 文件', () => {
   });
 
   it('没有真实 IP、主机名、密钥', () => {
-    const texts = FILES.map((f) => [f, read(f)]).concat([['README.md Docker 一节', dockerSection('README.md')], ['README.en.md Docker 一节', dockerSection('README.en.md')]]);
+    const texts = FILES.map((f) => [f, read(f)]).concat([['README.md Docker 一节', dockerSection('README.md')], ['README.zh.md Docker 一节', dockerSection('README.zh.md')]]);
     for (const [name, text] of texts) {
       for (const ip of text.match(/\b(?:\d{1,3}\.){3}\d{1,3}\b/g) || []) assert.ok(['127.0.0.1', '0.0.0.0'].includes(ip), `${name} 里有 IP ${ip}`);
       assert.doesNotMatch(text, /\.ts\.net\b|\.internal\b|\.lan\b/i, `${name} 里有内网主机名`);
@@ -94,7 +94,7 @@ describe('Docker 文件', () => {
   });
 
   it('README 中英文都有 Docker 一节，演示只绑本机并有风险提示，示例只用占位名', () => {
-    for (const [f, risk] of [['README.md', /不要.*公网/], ['README.en.md', /not .*internet/i]]) {
+    for (const [f, risk] of [['README.md', /not .*internet/i], ['README.zh.md', /不要.*公网/]]) {
       assert.match(read(f), /^## Docker/m, `${f} 没有 Docker 一节`);
       const s = dockerSection(f);
       assert.ok(s.length > 400, `${f} 的 Docker 一节太短`);
