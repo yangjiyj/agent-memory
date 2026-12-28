@@ -1,5 +1,7 @@
 # agent-memory
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-yangjiyj-agent-memory-62512a82/badge.svg)](https://www.tensorblock.co/mcp/servers/github-yangjiyj-agent-memory-62512a82)
+
 **One shared memory for every AI coding agent on every machine you own — and a diary of what you did each day.**
 
 [中文](README.zh.md) · [Changelog](CHANGELOG.md)

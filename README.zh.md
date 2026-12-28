@@ -1,5 +1,7 @@
 # agent-memory
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-yangjiyj-agent-memory-62512a82/badge.svg)](https://www.tensorblock.co/mcp/servers/github-yangjiyj-agent-memory-62512a82)
+
 **让你所有机器上的所有 AI 编程智能体共用一份记忆，并且记得你哪天干了什么。**
 
 [English](README.md) · [更新日志](CHANGELOG.md)
